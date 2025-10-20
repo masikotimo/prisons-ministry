@@ -15,26 +15,31 @@ function App() {
     {
       name: "Rachel Nantongo",
       role: "Founder & Director",
+      image: "/Rachael.jpeg",
       description: "Founder of Build Prison Ministries (BPM), and Preacher in prisons for 33 years. She is 72 years old. She worked as Office Administrator in various organisations from 1975, and retired from secular work in 2002, to be fully committed to the ministry. She got married in May 1974, and is a mother to two grown-up sons, and two daughters; and is a grandmother of seven grandchildren."
     },
     {
       name: "Ritah Zaningha Kawesa",
       role: "Children's Ministry Specialist",
+      image: "/Rita.jpeg",
       description: "A passionate Children's Church Minister from the age of 16, and is married, with three children. She loves worship music and is a minister with Petra Full Gospel Church. Ritah specialises in Child related soft skills like Etiquette, Public Speaking, and Financial Literacy; and believes that every child, given an opportunity can harness their potential. She holds a Bachelor's degree in Education, and an MA in Peace and Conflict."
     },
     {
-      name: "Pastor Chris Davis Nsubuga-Mugga",
-      role: "Prison Ministry Leader",
+      name: "Pst. Chris Nsubuga-Mugga",
+      role: "Finance Advisor",
+      image: "/Chris.jpeg",
       description: "Has been involved in Prison Ministry since the year 2003. He is a co-pastor with his wife, Lynnet, at Worship Harvest Church - Mukono Location. They have been married for more than 21 years, and together, they have two children - a son and a daughter. He is a certified coach, speaker, trainer and facilitator with Maxwell Leadership and Gravitas Impact Premium coaches; and holds a Bachelor's degree in Entrepreneurship & Small Business Management (Makerere University Business School), and MBA (ESAMI)."
     },
     {
       name: "Edrine Mukalazi",
       role: "Prison Outreach Coordinator",
+      image: "/Edrine.jpeg",
       description: "Has ministered in more than 60 Uganda prisons since the year 2012. He is married, and God has blessed them with twins, a boy and a girl. In addition, he holds a BA Education, Makerere University, and is a valued Secondary School educationist."
     },
     {
       name: "Dr. S. P. Kigozi",
-      role: "Public Health Advisor",
+      role: "Project  Reintegration advisor",
+      image: "/kigozi.jpeg",
       description: "Has been involved and heartily supporting prison ministry for more than 20 years. He is married to Ruth for more than 20 years, during which they've been blessed with four children. He is a member of the worship ministry at Full Gospel Church - Makerere; and passionate about evangelism. By trade, he is a public health researcher and faculty at Makerere University School of Public Health, London School of Hygiene & Tropical Medicine."
     }
   ];
@@ -114,8 +119,15 @@ function App() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {boardMembers.map((member, index) => (
               <div key={index} className="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">
-                <h3 className="text-xl font-semibold text-gray-800 mb-2">{member.name}</h3>
-                <p className="text-orange-600 font-medium mb-4">{member.role}</p>
+                <div className="flex flex-col items-center mb-4">
+                  <img 
+                    src={member.image} 
+                    alt={member.name}
+                    className="w-32 h-32 object-cover rounded-full mb-4 border-4 border-orange-100"
+                  />
+                  <h3 className="text-xl font-semibold text-gray-800 mb-2 text-center">{member.name}</h3>
+                  <p className="text-orange-600 font-medium mb-4 text-center">{member.role}</p>
+                </div>
                 <p className="text-gray-600 text-sm leading-relaxed">{member.description}</p>
               </div>
             ))}
@@ -150,7 +162,7 @@ function App() {
               </h3>
               <p className="mb-1">+256 701656769</p>
               <p className="mb-1">+256 772506203</p>
-              <p>+256 777022787</p>
+              <p>+256 751680244</p>
             </div>
             <div className="bg-blue-800 p-6 rounded-lg">
               <h3 className="text-xl font-semibold mb-4">Support Our Mission</h3>
@@ -224,9 +236,9 @@ function App() {
               <h3 className="text-2xl font-bold text-orange-800 mb-4">Risky Families Support Project</h3>
               <div className="mb-6">
                 <img 
-                  src="/WhatsApp Image 2025-09-10 at 23.15.35 (1).jpeg" 
-                  alt="Family Income Support" 
-                  className="w-full h-64 object-cover rounded-lg"
+                  src="/rirsky-families.jpeg" 
+                  alt="Two boys in school uniforms - Education Program" 
+                  className="w-full max-h-96 object-contain rounded-lg"
                 />
               </div>
               
@@ -349,7 +361,7 @@ function App() {
                 </div>
                 <div>
                   <img 
-                    src="/WhatsApp Image 2025-09-10 at 23.15.36 (1).jpeg" 
+                    src="/car-washing.jpeg" 
                     alt="Car Washing Project Launch" 
                     className="w-full h-48 object-cover rounded-lg"
                   />
@@ -362,7 +374,7 @@ function App() {
               <div className="grid md:grid-cols-2 gap-6 items-center">
                 <div>
                   <img 
-                    src="/WhatsApp Image 2025-09-10 at 23.15.34 (1).jpeg" 
+                    src="/endofyear.jpeg" 
                     alt="Annual Get-Together" 
                     className="w-full h-48 object-cover rounded-lg"
                   />
