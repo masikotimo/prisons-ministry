@@ -64,7 +64,7 @@ function App() {
             "All things become new" - 2 Corinthians 5:17
           </p>
           <button 
-            onClick={() => window.open('mailto:buildpministries@yahoo.com?subject=Donation Inquiry', '_blank')}
+            onClick={() => window.open('mailto:buildpministries@gmail.com?subject=Donation Inquiry', '_blank')}
             className="bg-orange-500 hover:bg-orange-600 text-white px-8 py-4 rounded-lg text-xl font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg"
           >
             <Heart className="inline-block mr-2 h-6 w-6" />
@@ -172,7 +172,7 @@ function App() {
                 <Mail className="h-6 w-6 mr-2" />
                 Email
               </h3>
-              <p className="mb-4">buildpministries@yahoo.com</p>
+              <p className="mb-4">buildpministries@gmail.com</p>
               
               <h3 className="text-xl font-semibold mb-4 flex items-center">
                 <Phone className="h-6 w-6 mr-2" />
@@ -186,7 +186,7 @@ function App() {
               <h3 className="text-xl font-semibold mb-4">Support Our Mission</h3>
               <p className="mb-6">Your donation can transform lives and bring hope to prisoners and their families across Uganda.</p>
               <button 
-                onClick={() => window.open('mailto:buildpministries@yahoo.com?subject=Donation Inquiry', '_blank')}
+                onClick={() => window.open('mailto:buildpministries@gmail.com?subject=Donation Inquiry', '_blank')}
                 className="w-full bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-lg font-semibold transition-colors"
               >
                 Make a Donation
@@ -442,7 +442,7 @@ function App() {
             Every event we organize, every life we touch, is made possible through the generous support of people like you.
           </p>
           <button 
-            onClick={() => window.open('mailto:buildpministries@yahoo.com?subject=Partnership Inquiry', '_blank')}
+            onClick={() => window.open('mailto:buildpministries@gmail.com?subject=Partnership Inquiry', '_blank')}
             className="bg-purple-600 hover:bg-purple-700 text-white px-8 py-3 rounded-lg font-semibold transition-colors"
           >
             Partner With Us
@@ -490,7 +490,7 @@ function App() {
                 );
               })}
               <button 
-                onClick={() => window.open('mailto:buildpministries@yahoo.com?subject=Donation Inquiry', '_blank')}
+                onClick={() => window.open('mailto:buildpministries@gmail.com?subject=Donation Inquiry', '_blank')}
                 className="bg-orange-500 hover:bg-orange-600 text-white px-6 py-2 rounded-lg font-semibold transition-colors flex items-center space-x-2"
               >
                 <Heart className="h-5 w-5" />
@@ -537,7 +537,7 @@ function App() {
                 })}
                 <button 
                   onClick={() => {
-                    window.open('mailto:buildpministries@yahoo.com?subject=Donation Inquiry', '_blank');
+                    window.open('mailto:buildpministries@gmail.com?subject=Donation Inquiry', '_blank');
                     setIsMobileMenuOpen(false);
                   }}
                   className="w-full bg-orange-500 hover:bg-orange-600 text-white px-4 py-3 rounded-lg font-semibold transition-colors flex items-center space-x-3"
@@ -581,7 +581,7 @@ function App() {
               <div className="space-y-2 text-gray-400">
                 <p className="flex items-center space-x-2">
                   <Mail className="h-4 w-4" />
-                  <span>buildpministries@yahoo.com</span>
+                  <span>buildpministries@gmail.com</span>
                 </p>
                 <p className="flex items-center space-x-2">
                   <Phone className="h-4 w-4" />
@@ -601,7 +601,7 @@ function App() {
                 We believe in the power of transformation through faith.
               </p>
               <button 
-                onClick={() => window.open('mailto:buildpministries@yahoo.com?subject=Support Inquiry', '_blank')}
+                onClick={() => window.open('mailto:buildpministries@gmail.com?subject=Support Inquiry', '_blank')}
                 className="mt-4 bg-orange-500 hover:bg-orange-600 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-colors"
               >
                 Support Our Work
