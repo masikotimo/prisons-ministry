@@ -78,7 +78,7 @@ function App() {
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-8">Our Mission</h2>
           <p className="text-lg md:text-xl text-gray-700 leading-relaxed">
-            Build Prison Ministries transforms the spiritual, moral and living conditions of prisoners, their families, and similar poor women-headed households in Uganda, through the gospel of Jesus Christ and appropriate development initiatives.
+            We reduce re-offending, prevent intergenerational crime, and combat lawlessness by transforming the lives of inmates, their families, and destitute women-headed households through the gospel of Jesus Christ and various development initiatives.
           </p>
         </div>
       </div>
@@ -120,11 +120,13 @@ function App() {
             {boardMembers.map((member, index) => (
               <div key={index} className="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">
                 <div className="flex flex-col items-center mb-4">
-                  <img 
-                    src={member.image} 
-                    alt={member.name}
-                    className="w-32 h-32 object-cover rounded-full mb-4 border-4 border-orange-100"
-                  />
+                  <div className="w-32 h-32 rounded-full mb-4 border-4 border-orange-100 overflow-hidden bg-gray-100 flex items-center justify-center p-2">
+                    <img 
+                      src={member.image} 
+                      alt={member.name}
+                      className="w-full h-full object-contain rounded-full"
+                    />
+                  </div>
                   <h3 className="text-xl font-semibold text-gray-800 mb-2 text-center">{member.name}</h3>
                   <p className="text-orange-600 font-medium mb-4 text-center">{member.role}</p>
                 </div>
@@ -390,27 +392,24 @@ function App() {
               </div>
             </div>
 
-            <div className="bg-green-50 p-8 rounded-lg shadow-md">
-              <h3 className="text-2xl font-bold text-green-800 mb-6">Launch of Build Prison Ministries (2002)</h3>
-              <div className="text-center">
-                <p className="text-gray-700 mb-6">
-                  The official launch of our ministry marked the beginning of our structured approach to transforming lives through faith and action across Uganda's prison system.
-                </p>
-                <p className="text-gray-600 text-sm">
-                  This milestone event established our commitment to serving prisoners, their families, and vulnerable communities with the love of Christ.
-                </p>
-              </div>
-            </div>
-
             <div className="bg-purple-50 p-8 rounded-lg shadow-md">
-              <h3 className="text-2xl font-bold text-purple-800 mb-6">Our First Office Structure</h3>
-              <div className="text-center">
-                <p className="text-gray-700 mb-6">
-                  The establishment of our first office structure provided a permanent base for coordinating our ministry activities and serving our community more effectively.
-                </p>
-                <p className="text-gray-600 text-sm">
-                  This physical presence demonstrated our long-term commitment to the communities we serve and provided a central hub for our expanding operations.
-                </p>
+              <h3 className="text-2xl font-bold text-purple-800 mb-6">Our very First Office Structure in 2002</h3>
+              <div className="grid md:grid-cols-2 gap-6 items-center">
+                <div>
+                  <p className="text-gray-700 mb-4">
+                    The establishment of our first office structure provided a permanent base for coordinating our ministry activities and serving our community more effectively.
+                  </p>
+                  <p className="text-gray-600 text-sm">
+                    This physical presence demonstrated our long-term commitment to the communities we serve and provided a central hub for our expanding operations.
+                  </p>
+                </div>
+                <div>
+                  <img 
+                    src="/first_building.jpeg" 
+                    alt="Our First Office Structure" 
+                    className="w-full h-96 object-cover rounded-lg"
+                  />
+                </div>
               </div>
             </div>
           </div>
