@@ -78,7 +78,7 @@ function App() {
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-8">Our Mission</h2>
           <p className="text-lg md:text-xl text-gray-700 leading-relaxed">
-            We reduce re-offending, prevent intergenerational crime, and combat lawlessness by transforming the lives of inmates, their families, and destitute women-headed households through the gospel of Jesus Christ and various development initiatives.
+            We restore incarcerated people and their families through spiritual, economic, and social programs.
           </p>
         </div>
       </div>
@@ -96,17 +96,33 @@ function App() {
             <div className="bg-orange-50 p-8 rounded-lg shadow-md">
               <Users className="h-12 w-12 text-orange-600 mb-4" />
               <h3 className="text-xl font-semibold text-gray-800 mb-4">Family Support</h3>
-              <p className="text-gray-700">Providing working capital and basic training in Book-keeping to prisoners' families and similar poor women-headed households to boost their domestic income from less than a dollar a day.</p>
+              <p className="text-gray-700 mb-4">
+                We support families of incarcerated people to restore dignity, reduce trauma, improve wellbeing, and strengthen family bonding.
+              </p>
+              <p className="text-gray-700 font-medium mb-2">Our services include:</p>
+              <ul className="text-gray-700 space-y-1 list-disc list-inside">
+                <li>Spiritual counseling, and emotional guidance.</li>
+                <li>Income facilitation for financial stability.</li>
+                <li>Emergency Relief for urgent crises.</li>
+                <li>Home visits and ongoing welfare follow-ups.</li>
+                <li>Reunification assistance to bring families together.</li>
+              </ul>
             </div>
             <div className="bg-green-50 p-8 rounded-lg shadow-md">
               <BookOpen className="h-12 w-12 text-green-600 mb-4" />
               <h3 className="text-xl font-semibold text-gray-800 mb-4">Education Support</h3>
-              <p className="text-gray-700">Paying school fees, uniforms, scholastic materials, and shoes for prisoners' children and those from similar poor women-headed households; as well as emergency medical and housing support.</p>
+              <p className="text-gray-700 mb-4">
+                Over 90% of our education resources fund Scholarships, School Supplies, Uniforms, Shoes, and Academic Monitoring for children of incarcerated parents. This vital support restores hope, and breaks cycles of intergenerational crime.
+              </p>
+              <p className="text-gray-700 font-medium mb-2">Selective Household Support:</p>
+              <p className="text-gray-700">
+                When surplus funds allow, we may occasionally extend assistance to high-risk children from women-led households facing similar vulnerabilities. Families impacted by incarceration remain our primary commitment.
+              </p>
             </div>
             <div className="bg-purple-50 p-8 rounded-lg shadow-md">
               <Building className="h-12 w-12 text-purple-600 mb-4" />
               <h3 className="text-xl font-semibold text-gray-800 mb-4">Skills Development</h3>
-              <p className="text-gray-700">Planting Income Generating/Skills Development Enterprises for unskilled ex-inmates; while providing working tools or working capital to the skilled.</p>
+              <p className="text-gray-700">Planting Income Generating/Skills Development Enterprises for unskilled formerly incarcerated people; while providing working tools or working capital to the skilled.</p>
             </div>
           </div>
         </div>
@@ -194,11 +210,33 @@ function App() {
         </div>
       </div>
 
+      {/* Mission Section */}
+      <div className="py-16 px-4 bg-white">
+        <div className="max-w-4xl mx-auto text-center">
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-8">Mission</h2>
+          <p className="text-xl text-gray-700">
+            We restore incarcerated people and their families through spiritual, economic, social programs.
+          </p>
+        </div>
+      </div>
+
+      {/* Vision Section */}
+      <div className="py-16 px-4 bg-gray-50">
+        <div className="max-w-4xl mx-auto text-center">
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-8">Vision Statement</h2>
+          <p className="text-xl text-gray-700 leading-relaxed">
+            To have a society where all formerly incarcerated people have the opportunity to become spiritually renewed, economically independent, and fully accepted by their family and community.
+          </p>
+        </div>
+      </div>
+
       {/* Goal Section */}
       <div className="py-16 px-4 bg-white">
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-8">Our Goal</h2>
-          <p className="text-xl text-gray-700">Building a godly, lawful, and self-reliant society.</p>
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-8">Goal</h2>
+          <p className="text-xl text-gray-700">
+            To equip incarcerated people and their families to become godly, lawful, and self-sufficient members of society.
+          </p>
         </div>
       </div>
 
@@ -230,7 +268,7 @@ function App() {
                 />
               </div>
               <p className="text-gray-700">
-                Evangelism and discipleship outreaches are made regularly to Uganda prisons country-wide. Spiritual and emotional support is given to the inmates, as well as toiletries, mainly soap. By July, 2025, we had ministered in 250 units, mostly upcountry, out of a total of 261 prisons in Uganda.
+                Evangelism and discipleship outreaches are made regularly to Uganda prisons country-wide. Spiritual and emotional support is given to the incarcerated people, as well as toiletries, mainly soap.
               </p>
             </div>
 
@@ -246,16 +284,16 @@ function App() {
               
               <div className="space-y-6">
                 <div>
-                  <h4 className="text-xl font-semibold text-gray-800 mb-3">(a) The Families Income Program</h4>
+                  <h4 className="text-xl font-semibold text-gray-800 mb-3">(a) Education Program</h4>
                   <p className="text-gray-700">
-                    Provides working capital grants of $200 a year, in installments, to prisoners' families and similar women-headed households to boost family income and wellbeing. These households live in dire poverty. The women heading the households are illiterate, and cannot qualify for well-paid skilled jobs, or Bank loans due to lack of collateral security. Many resort to petty trades like roasting maize that earn them less than a dollar a day, which income is insufficient to meet the basic domestic needs. Most live in shanty, dilapidated structures, eat one meal a day, cannot afford adequate medical facilities and the children do not go to school.
+                    Because many of the children of incarcerated people do not go to school, they are fond of loitering. A number become street children; while the girl children become victims of early marriages, and prostitution. The women caregivers are also often captivated by the same illicit trend too. The cycle of crime also keeps on revolving.
                   </p>
                 </div>
                 
                 <div>
-                  <h4 className="text-xl font-semibold text-gray-800 mb-3">(b) Education Program</h4>
+                  <h4 className="text-xl font-semibold text-gray-800 mb-3">(b) The Families Income Program</h4>
                   <p className="text-gray-700">
-                    Because many of the prisoners' children do not go to school, they are fond of loitering. A number become street children; while the girl children become victims of early marriages, and prostitution. The women heading the households are also often captivated by the same illicit trend too. The cycle of crime also keeps on revolving.
+                    Working capital grants of $200 a year, are provided in installments, to families of incarcerated people to boost family income and wellbeing. These households live in dire poverty. The women heading the households are illiterate, and cannot qualify for well-paid skilled jobs, or Bank loans to start potential businesses due to lack of collateral security. Many resort to petty trades like roasting maize that earns them less than a dollar a day, which income is insufficient to meet the basic domestic needs. Most live in shanty, dilapidated structures, eat one meal a day, cannot afford adequate medical facilities and the children do not go to school.
                   </p>
                 </div>
               </div>
@@ -271,7 +309,7 @@ function App() {
                 />
               </div>
               <p className="text-gray-700">
-                A Car Washing/Parking Bay providing income generation and skills development for 20 ex-inmates at a time was set up at Namasuba, approximately, two miles from Kampala City center, from the year 2002 - 2006. It is to be reactivated as an all Car Service enterprise.
+                A Car Washing/Parking Bay providing income generation and skills development for formerly incarcerated people, was set up at Namasuba village, approximately, two miles from Kampala City center, in the year 2002 to 2006. It is to be reactivated as an all Car Service enterprise.
               </p>
             </div>
           </div>
@@ -285,7 +323,7 @@ function App() {
           <div className="grid md:grid-cols-2 gap-6">
             <div className="bg-white p-6 rounded-lg shadow-md">
               <h3 className="text-lg font-semibold text-blue-800 mb-3">Prison Ministry Coverage</h3>
-              <p className="text-gray-700">To provide consistent spiritual and moral support through evangelism to 144 prison units across Uganda, reaching inmates in over half of the country's 261 prisons in twelve years.</p>
+              <p className="text-gray-700">To provide consistent spiritual and moral support through evangelism to not less than 50% of the 269 Uganda prison units in twelve years.</p>
             </div>
             <div className="bg-white p-6 rounded-lg shadow-md">
               <h3 className="text-lg font-semibold text-orange-800 mb-3">Salvation Impact</h3>
@@ -297,11 +335,11 @@ function App() {
             </div>
             <div className="bg-white p-6 rounded-lg shadow-md">
               <h3 className="text-lg font-semibold text-purple-800 mb-3">Education Support</h3>
-              <p className="text-gray-700">To provide quality education to 1,500 children from prisoners' families and similarly vulnerable backgrounds, empowering them with knowledge, hope, and opportunity for a brighter, more stable future.</p>
+              <p className="text-gray-700">To provide quality education to 1,500 children of incarcerated parents, empowering them with knowledge, hope, and opportunity to break the cycle and transform their future.</p>
             </div>
             <div className="bg-white p-6 rounded-lg shadow-md md:col-span-2">
               <h3 className="text-lg font-semibold text-red-800 mb-3">Community Engagement</h3>
-              <p className="text-gray-700">To establish regular monthly contact with prison inmates and vulnerable families by mobilizing and equipping 50 dedicated prison and community volunteers for consistent outreach, support, and spiritual encouragement.</p>
+              <p className="text-gray-700">To establish regular monthly contact with incarcerated people and their families by mobilizing and equipping 50 dedicated prison and community volunteers for consistent outreach, support, and spiritual encouragement.</p>
             </div>
           </div>
         </div>
@@ -355,10 +393,10 @@ function App() {
               <div className="grid md:grid-cols-2 gap-6 items-center">
                 <div>
                   <p className="text-gray-700 mb-4">
-                    An Income/Job Generating Project for ex-inmates that provided sustainable employment opportunities and skills development.
+                    An Income/Job Generating Project for formerly incarcerated people that provided sustainable employment opportunities and skills development.
                   </p>
                   <p className="text-gray-600 text-sm">
-                    This initiative helped 20 ex-inmates at a time, providing them with the means to reintegrate into society and support their families.
+                    This initiative helped 20 formerly incarcerated people at a time, providing them with the means to reintegrate into society and support their families.
                   </p>
                 </div>
                 <div>
@@ -383,35 +421,15 @@ function App() {
                 </div>
                 <div>
                   <p className="text-gray-700 mb-4">
-                    Annual gathering for prisoners' families and similar vulnerable households, bringing together our community for fellowship, encouragement, and celebration.
+                    Annual gathering for families of incarcerated people for fellowship, encouragement, and celebration.
                   </p>
                   <p className="text-gray-600 text-sm">
-                    These gatherings strengthen bonds within our community and provide a platform for sharing testimonies of transformation and hope.
+                    These gatherings strengthen bonds within the community and provide a platform for sharing testimonies of transformation and hope.
                   </p>
                 </div>
               </div>
             </div>
 
-            <div className="bg-purple-50 p-8 rounded-lg shadow-md">
-              <h3 className="text-2xl font-bold text-purple-800 mb-6">Our very First Office Structure in 2002</h3>
-              <div className="grid md:grid-cols-2 gap-6 items-center">
-                <div>
-                  <p className="text-gray-700 mb-4">
-                    The establishment of our first office structure provided a permanent base for coordinating our ministry activities and serving our community more effectively.
-                  </p>
-                  <p className="text-gray-600 text-sm">
-                    This physical presence demonstrated our long-term commitment to the communities we serve and provided a central hub for our expanding operations.
-                  </p>
-                </div>
-                <div>
-                  <img 
-                    src="/first_building.jpeg" 
-                    alt="Our First Office Structure" 
-                    className="w-full h-96 object-cover rounded-lg"
-                  />
-                </div>
-              </div>
-            </div>
           </div>
         </div>
       </div>
